@@ -1,0 +1,17 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+wa_session.sqlite3
+wa_session.sqlite3-shm
+wa_session.sqlite3-wal
+wa_session/
+
+instagrapi_session.json
+
+engajamento.db
+engajamento.db-wal
+engajamento.db-shm
+
+config.yaml

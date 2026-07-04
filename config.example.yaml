@@ -1,0 +1,19 @@
+timezone: "America/Sao_Paulo"
+
+grupos_padrao:
+  - "Nome do Grupo 1"
+  - "Nome do Grupo 2"
+
+grupos_lista:
+  - "Nome do Grupo 3"
+
+painel_controle: "Nome do Grupo de Controle do Bot"
+
+donos_imunes:
+  - "Últimos 6 dígitos dos números que serão ignorados na checagem."
+
+metas:
+  min_comentarios: 3
+  min_palavras_uteis: 3
+  limite_sorteio_links: 5
+  instagram_session_id: "Session ID da conta do Instagram responsável pela conferência"

@@ -1,0 +1,6 @@
+neonize
+instagrapi
+thefuzz
+apscheduler
+pydantic
+pyyaml
